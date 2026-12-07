@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zorvix Browser</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+body {
+  margin: 0;
+  padding: 25px;
+  background: #071326;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  color: #28e879;
+  font-size: 28px;
+  font-weight: bold;
+}
+main {
+  text-align: center;
+  margin-top: 90px;
+}
+h1 { font-size: 32px; }
+p { color: #b7c4d8; line-height: 1.6; }
+input {
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  background: #15243b;
+  border: 1px solid #43516a;
+  color: white;
+  margin: 25px 0 15px;
+  font-size: 16px;
+}
+button {
+  width: 100%;
+  padding: 17px;
+  border: 0;
+  border-radius: 12px;
+  background: #1877f2;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<header>ZORVIX</header>
+<main>
+<h1>Your Social World</h1>
+<p>Browse Facebook with Zorvix.</p>
+<input id="address" value="https://www.facebook.com">
+<button onclick="openFacebook()">Open Facebook</button>
+<p>Facebook may require its own browser for login and some features.</p>
+</main>
+<script>
+const tg = window.Telegram.WebApp;
+tg.ready();
+tg.expand();
+
+function openFacebook() {
+  tg.openLink("https://www.facebook.com");
+}
+</script>
+</body>
+</html>
